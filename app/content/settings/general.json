@@ -1,10 +1,10 @@
 {
-  "title": "Homev",
-  "titleTemplate": "| Bluise",
-  "welcomeText": "# Yo, I'm Bluise - A Nuxt.js & Netlify CMS boilerplate.\n\nAuthentic cred hoodie hashtag selfies. Raclette banjo cardigan cred. Kitsch XOXO lomo polaroid. Knausgaard put a bird on it four dollar toast leggings typewriter asymmetrical.\n\n\n\n\n\nHIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+  "title": "리사앤루이",
+  "titleTemplate": "%s | 노스트레스 힐링미용",
+  "welcomeText": "# 리사앤루이 - 반려견을 위한 노스트레스 힐링미용\n\n2014년부터 일산동구 식사동에서 프리미엄 반려견 미용을 선보이고 있습니다. 반려견 아로마테라피스트의 전문성과 섬세한 케어로 스트레스를 최소화한 미용 경험을 제공합니다.",
   "logo": "/images/uploads/logo.svg",
   "icon": "/images/uploads/logo.png",
   "loadingColor": "#0b3765",
-  "seoDescription": "A quickstart for Nuxt & Netlify CMS",
+  "seoDescription": "경기도 고양시 일산동구 식사동의 반려견 전문 미용원, 노스트레스 힐링미용과 아로마테라피로 유명한 리사앤루이",
   "seoMetaImage": ""
 }
