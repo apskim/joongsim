@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Manager</title>
+  <link rel="stylesheet" href="/photo-static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <h1>Photo Manager</h1>
+      <button id="scan-btn">폴더 다시 스캔</button>
+    </header>
+
+    <p class="desc">업로드 폴더를 스캔하고 썸네일/태그 JSON을 자동 생성합니다.</p>
+
+    <section id="gallery" class="gallery">
+      {% for photo in photos %}
+      <article class="card">
+        <a href="{{ photo.source_url }}" target="_blank" rel="noreferrer">
+          <img src="{{ photo.thumbnail_url }}" alt="{{ photo.filename }}" loading="lazy" />
+        </a>
+        <div class="meta">
+          <p class="filename">{{ photo.filename }}</p>
+          <p class="time">{{ photo.updated_at }}</p>
+          <div class="tags">
+            {% for tag in photo.tags %}
+            <span>#{{ tag }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+  </main>
+  <script src="/photo-static/app.js"></script>
+</body>
+</html>

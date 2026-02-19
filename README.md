@@ -59,3 +59,10 @@ yarn test
 4. Enable Git Gateway.
 
 _Note: You'll need to specify the Netlify URL when browsing the admin page locally._
+
+
+## Python Photo Manager (optional)
+
+A minimal Python photo manager with folder scan, thumbnail generation, tags JSON, and a simple gallery UI is available in `python_photo_manager/`.
+
+See: `python_photo_manager/README.md`
